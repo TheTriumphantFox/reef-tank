@@ -1,0 +1,13 @@
+# local only: screenshots, test zips, earlier versions
+build/
+archive/
+__pycache__/
+*.zip
+*.mp4
+# sample/: keep the scripts; the renders, videos, logs and contact sheets stay local
+sample/**/h3/
+sample/**/out/
+sample/**/tv-test/
+sample/**/*.log
+sample/**/*.jpg
+sample/**/*.png

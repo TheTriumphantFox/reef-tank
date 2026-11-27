@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="AquariumScene" extends="Scene">
+  <script type="text/brightscript" uri="pkg:/components/AquariumScene.brs" />
+  <children>
+    <Group id="tank" />
+    <Rectangle id="night" width="1920" height="1080" color="0x02081AFF" opacity="0.0" />
+  </children>
+</component>
